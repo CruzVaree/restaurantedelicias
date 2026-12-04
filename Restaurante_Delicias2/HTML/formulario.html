@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Restaurante Delicias</title>
+    <meta name="description" content="Regístrate para ver el menú y hacer pedidos en Restaurante Delicias.">
+    <link rel="icon" href="../IMAGENES/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/base.css?v=2">
+    <link rel="stylesheet" href="../CSS/formulario.css?v=2">
+</head>
+<body class="fondo-form">
+
+    <header class="cabecera-form">
+        <img src="../IMAGENES/logo.png" alt="Logotipo de Restaurante Delicias" width="72" height="72">
+        <h1>Crea tu registro</h1>
+        <p>Restaurante Delicias Conalep</p>
+    </header>
+
+    <main class="contenedor">
+        <form id="form-registro">
+            <div class="completo"><label for="nombre">Nombre completo</label><input type="text" id="nombre" name="nombre" autocomplete="name" maxlength="100" placeholder="Ingresa tu nombre" required></div>
+            <div class=""><label for="fecha">Fecha de nacimiento</label><input type="date" id="fecha" name="fecha" autocomplete="bday" min="1900-01-01" required></div>
+            <div class=""><label for="numero">Teléfono</label><input type="tel" id="numero" name="numero" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" title="10 dígitos, sin espacios" placeholder="7771234567" required></div>
+            <div class="completo"><label for="correo">Correo electrónico</label><input type="email" id="correo" name="correo" autocomplete="email" maxlength="100" placeholder="correo@ejemplo.com" required></div>
+            <div><label for="sexo">Sexo</label>
+                <select id="sexo" name="sexo" required>
+                    <option value="">Selecciona…</option>
+                    <option value="Masculino">Masculino</option>
+                    <option value="Femenino">Femenino</option>
+                    <option value="Otro">Otro</option>
+                </select></div>
+            <div><label for="visitas">Visitas por semana</label>
+                <input type="number" id="visitas" name="visitas" min="1" max="7" placeholder="Ej. 3" required></div>
+            <button type="submit" class="btn">Registrarme</button>
+            <p class="volver"><a href="../index.html">← Volver al inicio</a></p>
+        </form>
+    </main>
+
+    <script src="../js/registro.js"></script>
+</body>
+</html>

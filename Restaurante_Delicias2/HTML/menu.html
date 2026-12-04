@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Restaurante Delicias</title>
+    <meta name="description" content="Menú de Restaurante Delicias: elige tus platillos y genera tu ticket.">
+    <link rel="icon" href="../IMAGENES/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/base.css?v=2">
+    <link rel="stylesheet" href="../CSS/menu.css?v=2">
+</head>
+<body>
+    <header class="topbar">
+        <div class="contenedor-web topbar__in">
+            <a class="marca" href="../index.html"><img src="../IMAGENES/logo.png" alt="" width="40" height="40"><span>Delicias</span></a>
+            <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal"><span></span></button>
+            <nav id="nav-principal" aria-label="Principal"><a href="../index.html">Inicio</a><a href="menu.html" aria-current="page">Menú</a><a href="galeria.html">Galería</a><a href="horarios.html">Horarios</a><a href="ubicacion.html">Ubicación</a></nav>
+        </div>
+    </header>
+    <section class="cabecera-pagina">
+        <div class="contenedor-web"><h1>Nuestro menú</h1><p>Elige tus platillos y genera tu ticket al instante</p></div>
+    </section>
+
+    <main class="seccion" style="padding-top:48px">
+        <div class="contenedor-web">
+            <div class="herramientas">
+                <div class="chips" role="group" aria-label="Categorías"><button type="button" class="chip activo" data-cat="todos">Todos</button><button type="button" class="chip" data-cat="plato">Platos fuertes</button><button type="button" class="chip" data-cat="botana">Botanas</button><button type="button" class="chip" data-cat="ensalada">Ensaladas</button><button type="button" class="chip" data-cat="complemento">Complementos</button><button type="button" class="chip" data-cat="desayuno">Desayunos</button><button type="button" class="chip" data-cat="postre">Postres</button><button type="button" class="chip" data-cat="bebida">Bebidas</button></div>
+                <input type="search" id="buscador" class="buscador" placeholder="Buscar platillo…" aria-label="Buscar platillo">
+            </div>
+            <div class="layout-menu">
+                <div class="grid-menu">
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Filete de Res">
+                        <div class="foto"><img src="../IMAGENES/platillos/filete.webp" alt="Filete de Res" width="640" height="480" loading="eager" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Filete de Res</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$250.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Filete de Res">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Filete de Res" data-nombre="Filete de Res" data-precio="250">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Filete de Res">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Pollo Frito">
+                        <div class="foto"><img src="../IMAGENES/platillos/pollo-frito.webp" alt="Pollo Frito" width="640" height="480" loading="eager" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Pollo Frito</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$180.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Pollo Frito">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Pollo Frito" data-nombre="Pollo Frito" data-precio="180">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Pollo Frito">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Hamburguesa BBQ">
+                        <div class="foto"><img src="../IMAGENES/platillos/hamburguesa.webp" alt="Hamburguesa BBQ" width="640" height="480" loading="eager" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Hamburguesa BBQ</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$130.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Hamburguesa BBQ">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Hamburguesa BBQ" data-nombre="Hamburguesa BBQ" data-precio="130">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Hamburguesa BBQ">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Tacos al Pastor">
+                        <div class="foto"><img src="../IMAGENES/platillos/tacos-pastor.webp" alt="Tacos al Pastor" width="640" height="480" loading="eager" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Tacos al Pastor</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$15.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Tacos al Pastor">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Tacos al Pastor" data-nombre="Tacos al Pastor" data-precio="15">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Tacos al Pastor">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Pasta Alfredo">
+                        <div class="foto"><img src="../IMAGENES/platillos/pasta-alfredo.webp" alt="Pasta Alfredo" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Pasta Alfredo</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$180.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Pasta Alfredo">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Pasta Alfredo" data-nombre="Pasta Alfredo" data-precio="180">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Pasta Alfredo">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Hot Dog Especial">
+                        <div class="foto"><img src="../IMAGENES/platillos/hot-dog.webp" alt="Hot Dog Especial" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Hot Dog Especial</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$90.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Hot Dog Especial">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Hot Dog Especial" data-nombre="Hot Dog Especial" data-precio="90">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Hot Dog Especial">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="postre" data-nombre="Crepas de Nutella">
+                        <div class="foto"><img src="../IMAGENES/platillos/crepas-nutella.webp" alt="Crepas de Nutella" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Postre</span></div>
+                        <div class="cuerpo">
+                            <h3>Crepas de Nutella</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$95.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Crepas de Nutella">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Crepas de Nutella" data-nombre="Crepas de Nutella" data-precio="95">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Crepas de Nutella">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="postre" data-nombre="Helado Artesanal">
+                        <div class="foto"><img src="../IMAGENES/platillos/helado.webp" alt="Helado Artesanal" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Postre</span></div>
+                        <div class="cuerpo">
+                            <h3>Helado Artesanal</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$50.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Helado Artesanal">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Helado Artesanal" data-nombre="Helado Artesanal" data-precio="50">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Helado Artesanal">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="complemento" data-nombre="Puré de Papa">
+                        <div class="foto"><img src="../IMAGENES/platillos/pure-de-papa.webp" alt="Puré de Papa" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Complemento</span></div>
+                        <div class="cuerpo">
+                            <h3>Puré de Papa</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$50.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Puré de Papa">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Puré de Papa" data-nombre="Puré de Papa" data-precio="50">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Puré de Papa">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="bebida" data-nombre="Refrescos">
+                        <div class="foto"><img src="../IMAGENES/platillos/chescos.jpeg" alt="Refrescos" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Bebida</span></div>
+                        <div class="cuerpo">
+                            <h3>Refrescos</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$35.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Refrescos">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Refrescos" data-nombre="Refrescos" data-precio="35">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Refrescos">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="bebida" data-nombre="Frappé">
+                        <div class="foto"><img src="../IMAGENES/platillos/frappe.jpeg" alt="Frappé" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Bebida</span></div>
+                        <div class="cuerpo">
+                            <h3>Frappé</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$75.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Frappé">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Frappé" data-nombre="Frappé" data-precio="75">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Frappé">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="bebida" data-nombre="Agua de Sabor">
+                        <div class="foto"><img src="../IMAGENES/platillos/agua-de-sabor.webp" alt="Agua de Sabor" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Bebida</span></div>
+                        <div class="cuerpo">
+                            <h3>Agua de Sabor</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$30.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Agua de Sabor">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Agua de Sabor" data-nombre="Agua de Sabor" data-precio="30">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Agua de Sabor">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Pizza Pepperoni">
+                        <div class="foto"><img src="../IMAGENES/platillos/pizza.webp" alt="Pizza Pepperoni" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Pizza Pepperoni</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$220.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Pizza Pepperoni">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Pizza Pepperoni" data-nombre="Pizza Pepperoni" data-precio="220">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Pizza Pepperoni">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="ensalada" data-nombre="Ensalada César">
+                        <div class="foto"><img src="../IMAGENES/platillos/ensalada-cesar.webp" alt="Ensalada César" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Ensalada</span></div>
+                        <div class="cuerpo">
+                            <h3>Ensalada César</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$120.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Ensalada César">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Ensalada César" data-nombre="Ensalada César" data-precio="120">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Ensalada César">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="botana" data-nombre="Nachos Supremos">
+                        <div class="foto"><img src="../IMAGENES/platillos/nachos.webp" alt="Nachos Supremos" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Botana</span></div>
+                        <div class="cuerpo">
+                            <h3>Nachos Supremos</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$110.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Nachos Supremos">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Nachos Supremos" data-nombre="Nachos Supremos" data-precio="110">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Nachos Supremos">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Hamburguesa Doble">
+                        <div class="foto"><img src="../IMAGENES/platillos/hamburguesa.webp" alt="Hamburguesa Doble" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Hamburguesa Doble</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$170.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Hamburguesa Doble">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Hamburguesa Doble" data-nombre="Hamburguesa Doble" data-precio="170">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Hamburguesa Doble">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Burrito Especial">
+                        <div class="foto"><img src="../IMAGENES/platillos/burritoo.jpeg" alt="Burrito Especial" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Burrito Especial</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$140.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Burrito Especial">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Burrito Especial" data-nombre="Burrito Especial" data-precio="140">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Burrito Especial">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Costillas BBQ">
+                        <div class="foto"><img src="../IMAGENES/platillos/costillasBBQ.jpeg" alt="Costillas BBQ" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Costillas BBQ</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$280.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Costillas BBQ">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Costillas BBQ" data-nombre="Costillas BBQ" data-precio="280">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Costillas BBQ">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Lasaña Italiana">
+                        <div class="foto"><img src="../IMAGENES/platillos/lasana.jpeg" alt="Lasaña Italiana" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Lasaña Italiana</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$190.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Lasaña Italiana">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Lasaña Italiana" data-nombre="Lasaña Italiana" data-precio="190">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Lasaña Italiana">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="botana" data-nombre="Alitas Buffalo">
+                        <div class="foto"><img src="../IMAGENES/platillos/alitass.jpeg" alt="Alitas Buffalo" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Botana</span></div>
+                        <div class="cuerpo">
+                            <h3>Alitas Buffalo</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$150.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Alitas Buffalo">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Alitas Buffalo" data-nombre="Alitas Buffalo" data-precio="150">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Alitas Buffalo">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Hamburguesa Especial">
+                        <div class="foto"><img src="../IMAGENES/platillos/hamburguesa.webp" alt="Hamburguesa Especial" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Hamburguesa Especial</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$185.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Hamburguesa Especial">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Hamburguesa Especial" data-nombre="Hamburguesa Especial" data-precio="185">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Hamburguesa Especial">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Pizza Hawaiana">
+                        <div class="foto"><img src="../IMAGENES/platillos/pizza.webp" alt="Pizza Hawaiana" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Pizza Hawaiana</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$230.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Pizza Hawaiana">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Pizza Hawaiana" data-nombre="Pizza Hawaiana" data-precio="230">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Pizza Hawaiana">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Sushi Roll">
+                        <div class="foto"><img src="../IMAGENES/platillos/sushi.webp" alt="Sushi Roll" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Sushi Roll</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$210.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Sushi Roll">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Sushi Roll" data-nombre="Sushi Roll" data-precio="210">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Sushi Roll">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="complemento" data-nombre="Papas a la Francesa">
+                        <div class="foto"><img src="../IMAGENES/platillos/papas.jpeg" alt="Papas a la Francesa" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Complemento</span></div>
+                        <div class="cuerpo">
+                            <h3>Papas a la Francesa</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$65.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Papas a la Francesa">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Papas a la Francesa" data-nombre="Papas a la Francesa" data-precio="65">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Papas a la Francesa">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="desayuno" data-nombre="Chilaquiles Verdes">
+                        <div class="foto"><img src="../IMAGENES/platillos/chilaquiles.jpeg" alt="Chilaquiles Verdes" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Desayuno</span></div>
+                        <div class="cuerpo">
+                            <h3>Chilaquiles Verdes</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$120.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Chilaquiles Verdes">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Chilaquiles Verdes" data-nombre="Chilaquiles Verdes" data-precio="120">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Chilaquiles Verdes">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="plato" data-nombre="Enchiladas Suizas">
+                        <div class="foto"><img src="../IMAGENES/platillos/enchiladas.jpeg" alt="Enchiladas Suizas" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Plato fuerte</span></div>
+                        <div class="cuerpo">
+                            <h3>Enchiladas Suizas</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$145.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Enchiladas Suizas">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Enchiladas Suizas" data-nombre="Enchiladas Suizas" data-precio="145">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Enchiladas Suizas">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="desayuno" data-nombre="Hot Cakes Especiales">
+                        <div class="foto"><img src="../IMAGENES/platillos/hotcakes.jpeg" alt="Hot Cakes Especiales" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Desayuno</span></div>
+                        <div class="cuerpo">
+                            <h3>Hot Cakes Especiales</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$95.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Hot Cakes Especiales">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Hot Cakes Especiales" data-nombre="Hot Cakes Especiales" data-precio="95">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Hot Cakes Especiales">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tarjeta-platillo" data-cat="postre" data-nombre="Pastel de Chocolate">
+                        <div class="foto"><img src="../IMAGENES/platillos/pastel-chocolate.webp" alt="Pastel de Chocolate" width="640" height="480" loading="lazy" decoding="async"><span class="categoria">Postre</span></div>
+                        <div class="cuerpo">
+                            <h3>Pastel de Chocolate</h3>
+                            <div class="pie-tarjeta">
+                                <span class="precio">$85.00</span>
+                                <div class="contador">
+                                    <button type="button" class="paso" data-dir="-1" aria-label="Quitar uno de Pastel de Chocolate">−</button>
+                                    <input type="number" class="clase-cantidad" min="0" max="50" value="0" inputmode="numeric" aria-label="Cantidad de Pastel de Chocolate" data-nombre="Pastel de Chocolate" data-precio="85">
+                                    <button type="button" class="paso" data-dir="1" aria-label="Agregar uno de Pastel de Chocolate">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <p class="sin-resultados" id="sin-resultados" hidden>No encontramos platillos con ese criterio.</p>
+                </div>
+                <aside class="resumen" id="resumen" aria-live="polite">
+                    <h2>Tu pedido</h2>
+                    <ul id="resumen-lista"></ul>
+                    <div class="resumen__total"><span>Total</span><strong id="resumen-total">$0.00</strong></div>
+                    <button type="button" id="btn-ticket" class="btn" disabled>Generar ticket de compra</button>
+                    <button type="button" id="btn-vaciar" class="btn btn--ghost" disabled>Vaciar pedido</button>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <button type="button" id="barra-movil" class="barra-movil" hidden><span id="barra-texto">Ver pedido</span><span id="barra-total">$0.00</span></button>
+
+    <dialog id="dialogo-ticket" class="dialogo" aria-label="Ticket de compra"><div id="ticket-contenido"></div></dialog>
+
+    <footer class="pie">
+        <div class="contenedor-web">
+            <div class="pie__grid">
+                <div><h4>Restaurante Delicias</h4><p>Donde cada platillo cuenta una historia y cada bocado te hace sentir en casa.</p></div>
+                <div><h4>Navegación</h4><ul><li><a href="../index.html">Inicio</a></li><li><a href="menu.html">Menú</a></li><li><a href="galeria.html">Galería</a></li><li><a href="horarios.html">Horarios</a></li><li><a href="ubicacion.html">Ubicación</a></li></ul></div>
+                <div><h4>Contacto</h4><ul><li>Av. Conalep No. 28, Col. Azteca</li><li>Temixco, Morelos, C.P. 62588</li><li><a href="tel:+527772113789">777 211 3789</a></li></ul></div>
+            </div>
+            <p class="pie__fin">Ailed Sosa • Yatziri Pintor • Nara Montes • America Cuellar — Grupo 4105</p>
+        </div>
+    </footer>
+
+    <script src="../js/app.js?v=2"></script>
+    <script src="../js/menu.js?v=2"></script>
+</body>
+</html>
